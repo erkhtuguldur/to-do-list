@@ -8,6 +8,7 @@ class Program{
     createProject(name,id){
         const newProject= new Project(name,id);
         this.#projects.push(newProject);
+        return newProject;
     }
     deleteProject(id){
         for(let i=0;i<this.#projects.length;i++){
@@ -17,3 +18,4 @@ class Program{
         }
     }
 }
+export default Program;

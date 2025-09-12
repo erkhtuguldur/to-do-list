@@ -24,6 +24,7 @@ class Project{
     createTask(description,title,dueDate,priority,status,id){
         const newTask = new Task(description,title,dueDate,priority,status,id);
         this.#tasks.push(newTask);
+        return newTask;
     }
 
     deleteTask(id){
