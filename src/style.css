@@ -143,6 +143,8 @@ footer{
   flex-direction: column;
   padding: 1vh 0 1vh 0;
   gap: 1vh;
+  scrollbar-color: rgba(255, 255, 255, 0.219) rgb(0,128,0);
+  scrollbar-width: thin;
 }
 
 .projectItem{
@@ -152,6 +154,9 @@ footer{
   border-radius: 1vh ;
   display: flex;
   align-items: center;
+  justify-content: space-between;
+  padding-left: 2vh;
+  padding-right: 2vh;
 }
 
 #tasksTitle{
@@ -161,6 +166,9 @@ footer{
 }
 
 #tasksContainer{
+  display: flex;
+  flex-direction: column;
+  gap: 1vh;
   height: 60vh;
   border-radius: 1vh;
   background-color: rgba(255, 255, 255, 0.219);
@@ -168,16 +176,91 @@ footer{
   overflow-x: hidden;
 }
 
-#addTask{
+.taskItem{
   height: 5vh;
   border-radius: 1vh;
-  background-color: rgba(255, 255, 255, 0.219);
+  background-color: rgba(53, 3, 3, 0.459);
 }
 
 .addProjectForm{
   height: 10vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1vh;
+}
+
+#buttonsContainer{
+  display: flex;
+  justify-content: center;
+  gap: 1vh;
+}
+
+.projectFormButton{
+  height: 2.5vh;
+  width: 6vh;
+  font-size:0.9rem ;
+}
+
+#projectNameInput{
+  border: solid black 2px;
+  border-radius: 6px;
+  height: 2rem;
 }
 
 /* .hoverable:hover{
   background-color: rgba(255, 255, 255, 0.274);
 } */
+
+.modifyButton{
+  background-image: url(./assets/dots.png);
+  height: 2vh;
+  width: 2vh;
+  background-size: cover;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdownContent {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1000;
+  right: 0;
+  bottom: 100%;
+  border-radius: 3px;
+}
+
+.dropdownContent div  {
+  color: black;
+  padding: 1vh;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdownContent .dropdownButton:hover {
+  background-color: #dddddd;
+}
+
+.dropdown:hover .dropdownContent {
+  display: block;
+}
+
+.selected{
+  background-color: rgb(56, 175, 56);
+}
+
+
+#taskTitleWrapper{
+  color: white;
+  font-size: 3rem;
+}
+
+#tasksTitle{
+  display: flex;
+  align-items: center;
+  padding: 2vh;
+}

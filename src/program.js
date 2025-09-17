@@ -17,5 +17,13 @@ class Program{
             }
         }
     }
+    getProjectIndexById(id){
+        for(let i=0;i<this.#projects.length;i++){
+            if(this.#projects[i].id==id){
+                return i;
+            }
+        }
+        return -1;
+    }
 }
 export default Program;
