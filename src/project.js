@@ -14,6 +14,9 @@ class Project{
         return this.#name;
     }
 
+    get tasks(){
+        return this.#tasks;
+    }
     set name(name){
         this.#name=name;
     }
@@ -21,8 +24,8 @@ class Project{
         return this.#id;
     }
 
-    createTask(description,title,dueDate,priority,status,id){
-        const newTask = new Task(description,title,dueDate,priority,status,id);
+    createTask(description,title,dueDate,priority,status,id,projectId){
+        const newTask = new Task(description,title,dueDate,priority,status,id,projectId);
         this.#tasks.push(newTask);
         return newTask;
     }
@@ -33,6 +36,14 @@ class Project{
             this.#tasks.splice(i,1);
         }
        }
+    }
+    getTaskById(id){
+        for(let i=0;i<this.#tasks.length;i++){
+            if(this.#tasks[i].id==id){
+                return this.tasks[i];
+            }
+        }
+        return -1;
     }
 
 }
